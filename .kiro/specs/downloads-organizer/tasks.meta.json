@@ -1,0 +1,234 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `organize_downloads.py` with EXTENSION_MAP and imports": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222975248
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222989634
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223047937
+      }
+    ],
+    "1.2 Implement `get_downloads_folder()` function": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222976794
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223053920
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223162511
+      }
+    ],
+    "2.1 Implement `scan_files(folder)` function": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222977184
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223055254
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223161268
+      }
+    ],
+    "3.1 Implement `categorize_file(filepath)` function": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222977884
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223174364
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223261436
+      }
+    ],
+    "4.1 Implement `resolve_destination(filepath, category_folder)` function": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222978093
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223286424
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223426077
+      }
+    ],
+    "4.3 Implement `move_file(filepath, destination)` function": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222978223
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223287662
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223426815
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222978359
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223446503
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223722328
+      }
+    ],
+    "6.1 Implement `organize(folder)` function": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222978506
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223729254
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223942945
+      }
+    ],
+    "6.3 Implement `main()` CLI entry point": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222978660
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223948793
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224205184
+      }
+    ],
+    "7.1 Wire up `if __name__ == \"__main__\"` block and verify full pipeline": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222978804
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224211920
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224305290
+      }
+    ],
+    "8. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784222979050
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224312991
+      },
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224361337
+      }
+    ],
+    "2. Implement file scanning": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223161494
+      }
+    ],
+    "1. Create script skeleton and extension map": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223162656
+      }
+    ],
+    "3. Implement categorization logic": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223261568
+      }
+    ],
+    "4. Implement duplicate resolution and file movement": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784223427063
+      }
+    ],
+    "6. Implement orchestration and output": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224205312
+      }
+    ],
+    "7. Integration and end-to-end validation": [
+      {
+        "executionId": "720f63b5-e431-4093-a64c-5eb6422448ce",
+        "chatSessionId": "sess_4e39b66e-522b-468a-874a-ea83f201d0d6",
+        "timestamp": 1784224305434
+      }
+    ]
+  }
+}

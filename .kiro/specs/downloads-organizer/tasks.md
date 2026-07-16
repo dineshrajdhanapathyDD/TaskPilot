@@ -6,19 +6,19 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
 
 ## Tasks
 
-- [ ] 1. Create script skeleton and extension map
-  - [ ] 1.1 Create `organize_downloads.py` with EXTENSION_MAP and imports
+- [x] 1. Create script skeleton and extension map
+  - [x] 1.1 Create `organize_downloads.py` with EXTENSION_MAP and imports
     - Create the file with all standard library imports (`pathlib`, `shutil`, `sys`, `os`)
     - Define the full `EXTENSION_MAP` dictionary mapping extensions to category names
     - Include all categories: Documents, Images, Videos, Audio, Archives, Code, Executables
     - _Requirements: 2.1_
 
-  - [ ] 1.2 Implement `get_downloads_folder()` function
+  - [x] 1.2 Implement `get_downloads_folder()` function
     - Return platform-appropriate default Downloads directory using `Path.home() / "Downloads"`
     - _Requirements: 5.4_
 
-- [ ] 2. Implement file scanning
-  - [ ] 2.1 Implement `scan_files(folder)` function
+- [x] 2. Implement file scanning
+  - [x] 2.1 Implement `scan_files(folder)` function
     - Iterate top-level items in the given folder using `Path.iterdir()`
     - Filter to regular files only (exclude directories via `is_file()`)
     - Exclude hidden files (names starting with `.`)
@@ -29,8 +29,8 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
     - **Property 1: Scanner completeness and filtering**
     - **Validates: Requirements 1.1, 1.2, 1.3**
 
-- [ ] 3. Implement categorization logic
-  - [ ] 3.1 Implement `categorize_file(filepath)` function
+- [x] 3. Implement categorization logic
+  - [x] 3.1 Implement `categorize_file(filepath)` function
     - Extract file extension using `Path.suffix`
     - Convert extension to lowercase for case-insensitive matching
     - Look up extension in EXTENSION_MAP
@@ -45,8 +45,8 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
     - **Property 3: Case-insensitive extension matching**
     - **Validates: Requirements 2.4**
 
-- [ ] 4. Implement duplicate resolution and file movement
-  - [ ] 4.1 Implement `resolve_destination(filepath, category_folder)` function
+- [x] 4. Implement duplicate resolution and file movement
+  - [x] 4.1 Implement `resolve_destination(filepath, category_folder)` function
     - Compute initial destination as `category_folder / filepath.name`
     - If destination exists, increment counter and try `stem (N).suffix` pattern
     - Return first non-existing path
@@ -56,17 +56,17 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
     - **Property 5: Duplicate naming uniqueness and format**
     - **Validates: Requirements 4.1, 4.2**
 
-  - [ ] 4.3 Implement `move_file(filepath, destination)` function
+  - [x] 4.3 Implement `move_file(filepath, destination)` function
     - Create parent directories with `mkdir(parents=True, exist_ok=True)`
     - Move file using `shutil.move()`
     - Let PermissionError and OSError propagate for caller to handle
     - _Requirements: 3.1, 3.2, 3.3_
 
-- [ ] 5. Checkpoint - Ensure all tests pass
+- [x] 5. Checkpoint - Ensure all tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 6. Implement orchestration and output
-  - [ ] 6.1 Implement `organize(folder)` function
+- [x] 6. Implement orchestration and output
+  - [x] 6.1 Implement `organize(folder)` function
     - Call `scan_files` to get file list
     - For each file: categorize, resolve destination, attempt move
     - Catch PermissionError and OSError per file, record in `_errors` list
@@ -77,7 +77,7 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
     - **Property 8: Error resilience**
     - **Validates: Requirements 6.1, 6.3**
 
-  - [ ] 6.3 Implement `main()` CLI entry point
+  - [x] 6.3 Implement `main()` CLI entry point
     - Parse optional command-line argument for folder path using `sys.argv`
     - Default to `get_downloads_folder()` if no argument provided
     - Validate folder exists; print error to stderr and exit with code 1 if not
@@ -91,8 +91,8 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
     - **Property 7: Per-file output completeness**
     - **Validates: Requirements 5.1, 5.2**
 
-- [ ] 7. Integration and end-to-end validation
-  - [ ] 7.1 Wire up `if __name__ == "__main__"` block and verify full pipeline
+- [x] 7. Integration and end-to-end validation
+  - [x] 7.1 Wire up `if __name__ == "__main__"` block and verify full pipeline
     - Add script entry point guard calling `main()`
     - Write an integration test that creates a temp directory with mixed files, runs `organize()`, and verifies files are in correct category folders
     - _Requirements: 3.1, 5.1, 5.2, 5.3_
@@ -101,7 +101,7 @@ Implement a single-file Python script (`organize_downloads.py`) that scans a Dow
     - **Property 4: File movement correctness**
     - **Validates: Requirements 3.1, 3.3**
 
-- [ ] 8. Final checkpoint - Ensure all tests pass
+- [x] 8. Final checkpoint - Ensure all tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes
